@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <path d="M9 3V21" stroke="white" stroke-width="1.5" stroke-linecap="round">
+    <animate attributeName="d" values="M9 8V21; M9 3V21; M9 12V21; M9 8V21" dur="1.2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M6 7V17" stroke="white" stroke-width="1.5" stroke-linecap="round">
+    <animate attributeName="d" values="M6 10V17; M6 7V17; M6 14V17; M6 10V17" dur="1s" repeatCount="indefinite"/>
+  </path>
+  <path d="M12 6V18" stroke="white" stroke-width="1.5" stroke-linecap="round">
+    <animate attributeName="d" values="M12 6V18; M12 3V18; M12 10V18; M12 6V18" dur="1.4s" repeatCount="indefinite"/>
+  </path>
+  <path d="M15 9V15" stroke="white" stroke-width="1.5" stroke-linecap="round">
+    <animate attributeName="d" values="M15 12V15; M15 9V15; M15 14V15; M15 12V15" dur="1s" repeatCount="indefinite"/>
+  </path>
+  <path d="M18 7V17" stroke="white" stroke-width="1.5" stroke-linecap="round">
+    <animate attributeName="d" values="M18 11V17; M18 7V17; M18 14V17; M18 11V17" dur="1.3s" repeatCount="indefinite"/>
+  </path>
+  <path d="M21 11V13" stroke="white" stroke-width="1.5" stroke-linecap="round">
+    <animate attributeName="d" values="M21 11V13; M21 9V13; M21 12V13; M21 11V13" dur="0.8s" repeatCount="indefinite"/>
+  </path>
+  <path d="M3 11V13" stroke="white" stroke-width="1.5" stroke-linecap="round">
+    <animate attributeName="d" values="M3 11V13; M3 9V13; M3 12V13; M3 11V13" dur="0.9s" repeatCount="indefinite"/>
+  </path>
+</svg>
